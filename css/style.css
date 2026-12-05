@@ -123,13 +123,13 @@
 .coluna-1 {
     flex:1;
     min-width:250px;
-    text-align:auto;
+    text-align:left;
 }
 
 .coluna-2 {
     flex:1;
     min-width:250px;
-    text-align:auto;
+    text-align:right;
 }
 
 .rodape h5 {
